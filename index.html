@@ -215,14 +215,17 @@
       width: 100%;
       max-width: 460px;
       justify-self: end;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 12px;
     }
 
     .hero-portrait img {
       width: 100%;
-      height: auto;
+      height: 100%;
       aspect-ratio: 4 / 5;
       object-fit: cover;
-      object-position: 100% center;
+      object-position: right center;
       border-radius: 12px;
     }
 
@@ -654,7 +657,7 @@
       .nav a { padding: 8px 12px; font-size: 13px; }
       .hero { grid-template-columns: 1fr; padding-top: 150px; padding-bottom: 40px; }
       .hero-portrait { max-width: none; }
-      .hero-portrait img { aspect-ratio: 5 / 4; object-position: 100% 40%; }
+      .hero-portrait img { aspect-ratio: 4 / 5; object-position: right center; }
       .eyebrow { gap: 8px; margin-bottom: 20px; }
       .pill { font-size: 10px; padding: 9px 10px; }
       .location { font-size: 12px; }
@@ -708,7 +711,7 @@
       </div>
 
       <figure class="hero-portrait">
-        <img src="preview-assets/home-bg.jpg" alt="Tarek Alexander Khnijer" width="1200" height="800" fetchpriority="high">
+        <img src="preview-assets/home-bg.jpg?v=portrait-centered" alt="Tarek Alexander Khnijer" width="1200" height="800" fetchpriority="high">
       </figure>
     </section>
 
@@ -817,6 +820,8 @@
             <li>Adobe Illustrator</li>
             <li>APIs</li>
             <li>Figma</li>
+            <li>Houdini — 3D Modeling</li>
+            <li>Autodesk Maya — 3D Modeling</li>
           </ul>
         </article>
         <article class="meta-card reveal">
@@ -830,6 +835,7 @@
             <li>Usability Testing</li>
             <li>Copywriting</li>
             <li>Scent Interaction</li>
+            <li>3D Modeling</li>
           </ul>
         </article>
       </div>
